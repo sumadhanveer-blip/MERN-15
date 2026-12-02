@@ -1,0 +1,5 @@
+npm create vite@latest react-lab -- --template react
+cd react-lab
+npm install
+npm run dev
+
